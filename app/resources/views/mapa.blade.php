@@ -7,27 +7,11 @@
     <title>Fuentes de Valencia</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-    <style>
-        html,
-        body {
-            height: 100%;
-            margin: 0;
-        }
-
-        #mapa {
-            height: 100%;
-        }
-
-        .popup-foto {
-            width: 200px;
-            max-width: 100%;
-            margin-top: 6px;
-            display: block;
-        }
-    </style>
+    <link rel="stylesheet" href="{{ asset('css/mapa.css') }}">
 </head>
 
 <body>
+    <a class="volver" href="{{ route('inicio') }}">← Inicio</a>
     <div id="mapa"></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
