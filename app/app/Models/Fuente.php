@@ -19,7 +19,7 @@ class Fuente extends Model
     ];
 
     protected $casts = [
-        'latitud' => 'float',   // así el JSON lleva números y no strings
+        'latitud' => 'float',
         'longitud' => 'float',
         'activa' => 'boolean',
     ];
